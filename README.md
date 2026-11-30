@@ -465,6 +465,7 @@ P0: 시연에 꼭 필요 / P1: 완성도 상승 / P2: 시간 남으면
 | KOTOX (train, valid) | MIT | 학습 (우회 표현) |
 | BEEP! korean-hate-speech | CC BY-SA 4.0 | 정상(`none`) 문장만 학습에 사용 |
 | Chatbot_data | MIT | 정상 문장 |
+| Kaggle tanat05/korean-hate-chat-data (v7) | CC BY-NC-SA 4.0 (비상업) | 학습 (v6부터). 채팅 문장을 뽑아 우리 기준으로 다시 라벨해서 쓴다. 15%는 평가 전용 |
 | K-MHaS test, KOTOX test | 위와 같음 | 평가 전용 |
 | Smilegate UnSmile | CC BY-NC-ND 4.0 | 평가 전용 (변경 금지 조건이라 증강에 쓰지 않음) |
 | KOLD 외 | 라이선스가 없거나 라벨 기준이 우리와 맞지 않음 | 쓰지 않음 (계획에서는 KOLD를 확인 후 쓰기로 했었다) |
